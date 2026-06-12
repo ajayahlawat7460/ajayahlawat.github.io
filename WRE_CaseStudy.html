@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>White Raven Elegance — Brand & Build Case Study</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --navy: #0D1B2A;
+    --navy-mid: #152238;
+    --navy-light: #1E3A5F;
+    --gold: #B8912A;
+    --gold-light: #D4A843;
+    --gold-pale: #F5E8C8;
+    --white: #FFFFFF;
+    --off-white: #F7F4EE;
+    --muted: #8A9BB0;
+    --border: rgba(184,145,42,0.25);
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--navy);
+    color: var(--white);
+    font-family: 'Inter', sans-serif;
+    font-weight: 300;
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 4rem 2rem;
+    position: relative;
+    border-bottom: 1px solid var(--border);
+    background:
+      radial-gradient(ellipse 60% 50% at 50% 0%, rgba(30,58,95,0.6) 0%, transparent 70%),
+      var(--navy);
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(var(--border) 1px, transparent 1px),
+      linear-gradient(90deg, var(--border) 1px, transparent 1px);
+    background-size: 60px 60px;
+    opacity: 0.3;
+  }
+
+  .hero-eyebrow {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.3em;
+    color: var(--gold);
+    text-transform: uppercase;
+    margin-bottom: 2rem;
+    position: relative;
+  }
+
+  .hero-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(3rem, 10vw, 7rem);
+    font-weight: 300;
+    line-height: 0.95;
+    letter-spacing: -0.02em;
+    position: relative;
+    margin-bottom: 1.5rem;
+  }
+
+  .hero-title em {
+    font-style: italic;
+    color: var(--gold-light);
+  }
+
+  .hero-sub {
+    font-size: 0.9rem;
+    color: var(--muted);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    margin-bottom: 3rem;
+    position: relative;
+  }
+
+  .hero-stats {
+    display: flex;
+    gap: 3rem;
+    position: relative;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .stat {
+    text-align: center;
+  }
+
+  .stat-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.8rem;
+    font-weight: 300;
+    color: var(--gold-light);
+    line-height: 1;
+    display: block;
+  }
+
+  .stat-label {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-top: 0.3rem;
+    display: block;
+  }
+
+  /* ── SECTIONS ── */
+  section {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 5rem 2rem;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .section-eyebrow {
+    font-size: 0.68rem;
+    font-weight: 500;
+    letter-spacing: 0.3em;
+    color: var(--gold);
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+  }
+
+  .section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    font-weight: 300;
+    line-height: 1.1;
+    margin-bottom: 2rem;
+  }
+
+  .section-title em { font-style: italic; color: var(--gold-light); }
+
+  p {
+    font-size: 0.95rem;
+    color: rgba(255,255,255,0.75);
+    line-height: 1.85;
+    margin-bottom: 1.2rem;
+    max-width: 680px;
+  }
+
+  /* ── TIMELINE ── */
+  .timeline {
+    position: relative;
+    padding-left: 2rem;
+    margin-top: 2.5rem;
+  }
+
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0.5rem;
+    bottom: 0.5rem;
+    width: 1px;
+    background: var(--border);
+  }
+
+  .tl-item {
+    position: relative;
+    padding-bottom: 2.5rem;
+    padding-left: 1.5rem;
+  }
+
+  .tl-item::before {
+    content: '';
+    position: absolute;
+    left: -2rem;
+    top: 0.45rem;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--gold);
+    border: 1px solid var(--navy);
+    box-shadow: 0 0 0 3px rgba(184,145,42,0.2);
+  }
+
+  .tl-month {
+    font-size: 0.68rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 0.3rem;
+  }
+
+  .tl-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.3rem;
+    font-weight: 400;
+    margin-bottom: 0.4rem;
+  }
+
+  .tl-body {
+    font-size: 0.88rem;
+    color: rgba(255,255,255,0.6);
+    line-height: 1.7;
+    max-width: 600px;
+    margin: 0;
+  }
+
+  /* ── TECH STACK GRID ── */
+  .stack-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1px;
+    border: 1px solid var(--border);
+    margin-top: 2rem;
+  }
+
+  .stack-item {
+    padding: 1.5rem;
+    border: 1px solid var(--border);
+    background: rgba(255,255,255,0.02);
+    transition: background 0.2s;
+  }
+
+  .stack-item:hover { background: rgba(184,145,42,0.06); }
+
+  .stack-icon {
+    font-size: 1.4rem;
+    margin-bottom: 0.7rem;
+    display: block;
+  }
+
+  .stack-name {
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--white);
+    margin-bottom: 0.25rem;
+  }
+
+  .stack-desc {
+    font-size: 0.78rem;
+    color: var(--muted);
+    line-height: 1.5;
+    margin: 0;
+  }
+
+  /* ── METRICS ── */
+  .metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1px;
+    border: 1px solid var(--border);
+    margin-top: 2rem;
+  }
+
+  .metric-card {
+    padding: 2rem 1.5rem;
+    background: rgba(255,255,255,0.02);
+    border: 1px solid var(--border);
+    text-align: center;
+  }
+
+  .metric-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 3.5rem;
+    font-weight: 300;
+    color: var(--gold-light);
+    line-height: 1;
+    display: block;
+  }
+
+  .metric-label {
+    font-size: 0.72rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-top: 0.5rem;
+    display: block;
+  }
+
+  .metric-note {
+    font-size: 0.78rem;
+    color: rgba(255,255,255,0.4);
+    margin-top: 0.3rem;
+    display: block;
+    font-style: italic;
+  }
+
+  /* ── LOGO GALLERY ── */
+  .gallery-label {
+    font-size: 0.68rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1rem;
+    margin-top: 2.5rem;
+  }
+
+  .logo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 1px;
+    border: 1px solid var(--border);
+  }
+
+  .logo-cell {
+    aspect-ratio: 1;
+    background: #F8F8F8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .logo-cell.dark { background: var(--navy-mid); }
+
+  .logo-cell img {
+    width: 85%;
+    height: 85%;
+    object-fit: contain;
+  }
+
+  .logo-cell .logo-tag {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(0,0,0,0.6);
+    font-size: 0.6rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--gold);
+    padding: 0.25rem 0.5rem;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.2s;
+  }
+
+  .logo-cell:hover .logo-tag { opacity: 1; }
+
+  /* ── BRAND IDENTITY BLOCK ── */
+  .identity-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1px;
+    border: 1px solid var(--border);
+    margin-top: 2rem;
+  }
+
+  @media (max-width: 600px) {
+    .identity-grid { grid-template-columns: 1fr; }
+  }
+
+  .identity-cell {
+    padding: 1.8rem;
+    background: rgba(255,255,255,0.02);
+    border: 1px solid var(--border);
+  }
+
+  .identity-label {
+    font-size: 0.65rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 0.6rem;
+  }
+
+  .identity-value {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.3rem;
+    font-weight: 400;
+    line-height: 1.4;
+    color: var(--white);
+  }
+
+  .identity-sub {
+    font-size: 0.8rem;
+    color: var(--muted);
+    margin-top: 0.4rem;
+    margin-bottom: 0;
+  }
+
+  .color-swatch {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 0.8rem;
+    flex-wrap: wrap;
+  }
+
+  .swatch {
+    width: 32px;
+    height: 32px;
+    border-radius: 2px;
+    border: 0.5px solid rgba(255,255,255,0.15);
+  }
+
+  /* ── LESSONS LEARNED ── */
+  .lessons-list {
+    margin-top: 2rem;
+    list-style: none;
+  }
+
+  .lessons-list li {
+    padding: 1.2rem 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 0.92rem;
+    color: rgba(255,255,255,0.72);
+    line-height: 1.7;
+    padding-left: 1.5rem;
+    position: relative;
+    max-width: none;
+    margin: 0;
+  }
+
+  .lessons-list li::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    color: var(--gold);
+    font-size: 0.85rem;
+  }
+
+  .lessons-list li strong {
+    color: var(--white);
+    font-weight: 500;
+  }
+
+  /* ── CLOSING ── */
+  .closing {
+    text-align: center;
+    padding: 6rem 2rem;
+    max-width: 960px;
+    margin: 0 auto;
+  }
+
+  .closing-quote {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1.6rem, 4vw, 2.6rem);
+    font-weight: 300;
+    font-style: italic;
+    color: var(--gold-pale);
+    line-height: 1.4;
+    margin-bottom: 2rem;
+  }
+
+  .closing-attr {
+    font-size: 0.75rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 2rem;
+    text-align: center;
+  }
+
+  footer p {
+    font-size: 0.75rem;
+    color: var(--muted);
+    letter-spacing: 0.1em;
+    margin: 0;
+    max-width: none;
+  }
+
+  footer span { color: var(--gold); }
+
+  /* ── CALLOUT BOX ── */
+  .callout {
+    border: 1px solid var(--border);
+    background: rgba(184,145,42,0.05);
+    padding: 1.5rem 1.8rem;
+    margin: 2rem 0;
+  }
+
+  .callout p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: rgba(255,255,255,0.7);
+  }
+
+  .callout strong { color: var(--gold-light); font-weight: 500; }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    padding: 1rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(13,27,42,0.9);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .nav-brand {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1rem;
+    font-weight: 400;
+    letter-spacing: 0.1em;
+    color: var(--white);
+    text-decoration: none;
+  }
+
+  .nav-brand span { color: var(--gold); }
+
+  .nav-tag {
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="nav-brand" href="#">White Raven <span>Elegance</span></a>
+  <span class="nav-tag">Brand & Build Case Study</span>
+</nav>
+
+<!-- HERO -->
+<div class="hero" style="padding-top:8rem;">
+  <p class="hero-eyebrow">Portfolio Case Study · 2024</p>
+  <h1 class="hero-title">White Raven<br><em>Elegance</em></h1>
+  <p class="hero-sub">Premium Clothing Brand · Built from Zero · Fully Operational</p>
+  <div class="hero-stats">
+    <div class="stat">
+      <span class="stat-num">400+</span>
+      <span class="stat-label">Products Listed</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num">10</span>
+      <span class="stat-label">Live Transactions</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num">3+</span>
+      <span class="stat-label">Months to Build</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num">₹0</span>
+      <span class="stat-label">Starting Capital</span>
+    </div>
+  </div>
+</div>
+
+<!-- OVERVIEW -->
+<section>
+  <p class="section-eyebrow">The Project</p>
+  <h2 class="section-title">A brand built on <em>belief</em>,<br>not budget.</h2>
+  <p>White Raven Elegance was a fully operational D2C fashion e-commerce store built entirely from scratch — zero investment, zero team, zero prior development experience — by one person working night shifts at a BPO in Gurgaon.</p>
+  <p>The store launched on Shopify with a custom-coded theme, 400+ manually catalogued products, Razorpay payment gateway integration, and a complete brand identity developed from the ground up. It received real orders from real customers before being closed due to funding constraints in early 2025.</p>
+  <div class="callout">
+    <p><strong>The name:</strong> A white raven is nature's rarest anomaly — something that shouldn't exist by ordinary rules, yet does. The brand was built on the same idea: that elegance doesn't require wealth, and that a solo founder with no capital could build something that looked and felt like a premium label.</p>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section>
+  <p class="section-eyebrow">How It Was Built</p>
+  <h2 class="section-title">Three months of <em>daily</em> iteration.</h2>
+  <p>Every element was built, tested, revised, and improved — often at 2am, between support shifts, on a laptop keyboard.</p>
+
+  <div class="timeline">
+    <div class="tl-item">
+      <p class="tl-month">Month 1 — July 2024</p>
+      <p class="tl-title">Brand identity & logo exploration</p>
+      <p class="tl-body">30+ logo concepts explored across 5 distinct visual directions — WR monogram with wings, raven silhouette emblem series, thread-spool circular badge, typographic wordmark family, and abstract letterform. Colour psychology tested across navy, royal blue, sky blue, teal, slate, and purple. Final direction settled: deep navy + gold + white raven head with W embedded in the feathers.</p>
+    </div>
+    <div class="tl-item">
+      <p class="tl-month">Month 1–2 — July–August 2024</p>
+      <p class="tl-title">Shopify theme development</p>
+      <p class="tl-body">Custom Shopify theme built using CSS and Liquid templating. Home page, collection pages, product detail pages, cart, checkout, and all policy pages coded and styled to match the brand identity. Mobile-first layout. No premium theme purchased — built from the base.</p>
+    </div>
+    <div class="tl-item">
+      <p class="tl-month">Month 2 — August 2024</p>
+      <p class="tl-title">Product catalogue — 400+ SKUs</p>
+      <p class="tl-body">400–500 products manually added to the store. Each product required: title, description, pricing, category tagging, variant configuration, and image upload. This was a sustained operational exercise in e-commerce catalogue management at real scale.</p>
+    </div>
+    <div class="tl-item">
+      <p class="tl-month">Month 2–3 — August–September 2024</p>
+      <p class="tl-title">Payment gateway & go-live</p>
+      <p class="tl-body">Razorpay integrated as the payment gateway — handling UPI, cards, net banking, and wallets. Store tested end-to-end: product discovery → cart → checkout → payment → order confirmation. 10 real customer transactions completed successfully post-launch.</p>
+    </div>
+    <div class="tl-item">
+      <p class="tl-month">Ongoing — Sep 2024 onwards</p>
+      <p class="tl-title">Brand storytelling & Instagram presence</p>
+      <p class="tl-body">Instagram handle @whiteravenelegance launched. Brand narrative written using the philosophy of enclothed cognition — the idea that what we wear shapes how we think and feel. Content strategy planned across Reels, product showcases, poetry-driven storytelling, and audience building.</p>
+    </div>
+    <div class="tl-item">
+      <p class="tl-month">Early 2025</p>
+      <p class="tl-title">Store closed — funding constraints</p>
+      <p class="tl-body">The store was operational and receiving orders. It was closed due to capital constraints — not due to any technical failure or lack of product-market fit. The domain, brand assets, and codebase were preserved. The founder intends to rebuild when financially positioned to do so.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TECH STACK -->
+<section>
+  <p class="section-eyebrow">Technical Stack</p>
+  <h2 class="section-title">Built with <em>real tools</em>,<br>in production.</h2>
+  <p>Every tool below was used in a live, customer-facing environment — not a local dev server or a sandbox.</p>
+
+  <div class="stack-grid">
+    <div class="stack-item">
+      <span class="stack-icon">🛍️</span>
+      <p class="stack-name">Shopify</p>
+      <p class="stack-desc">Platform foundation. Custom theme, collections, product management, order processing.</p>
+    </div>
+    <div class="stack-item">
+      <span class="stack-icon">💅</span>
+      <p class="stack-name">CSS + Liquid</p>
+      <p class="stack-desc">Theme styled from scratch. Shopify's Liquid templating for dynamic product and collection pages.</p>
+    </div>
+    <div class="stack-item">
+      <span class="stack-icon">💳</span>
+      <p class="stack-name">Razorpay</p>
+      <p class="stack-desc">Live payment gateway. UPI, cards, wallets. 10 real transactions processed successfully.</p>
+    </div>
+    <div class="stack-item">
+      <span class="stack-icon">📸</span>
+      <p class="stack-name">Instagram</p>
+      <p class="stack-desc">@whiteravenelegance. Brand presence, product showcases, story-driven content strategy.</p>
+    </div>
+    <div class="stack-item">
+      <span class="stack-icon">🤖</span>
+      <p class="stack-name">AI-assisted tools</p>
+      <p class="stack-desc">ChatGPT for brand narrative refinement. AI image generation for logo iteration and exploration.</p>
+    </div>
+    <div class="stack-item">
+      <span class="stack-icon">📊</span>
+      <p class="stack-name">Shopify Analytics</p>
+      <p class="stack-desc">Traffic monitoring, conversion tracking, order management via Shopify's built-in dashboard.</p>
+    </div>
+  </div>
+</section>
+
+<!-- METRICS -->
+<section>
+  <p class="section-eyebrow">What Was Achieved</p>
+  <h2 class="section-title">Numbers that <em>matter.</em></h2>
+
+  <div class="metrics-grid">
+    <div class="metric-card">
+      <span class="metric-num">400+</span>
+      <span class="metric-label">Products Catalogued</span>
+      <span class="metric-note">Manually added, each with full metadata</span>
+    </div>
+    <div class="metric-card">
+      <span class="metric-num">10</span>
+      <span class="metric-label">Real Orders Completed</span>
+      <span class="metric-note">Live Razorpay transactions, real customers</span>
+    </div>
+    <div class="metric-card">
+      <span class="metric-num">30+</span>
+      <span class="metric-label">Logo Concepts Created</span>
+      <span class="metric-note">5 visual directions fully explored</span>
+    </div>
+    <div class="metric-card">
+      <span class="metric-num">₹0</span>
+      <span class="metric-label">Starting Investment</span>
+      <span class="metric-note">Bootstrapped entirely from zero capital</span>
+    </div>
+  </div>
+</section>
+
+<!-- BRAND IDENTITY -->
+<section>
+  <p class="section-eyebrow">Brand Identity</p>
+  <h2 class="section-title">Every detail was <em>intentional.</em></h2>
+  <p>The visual and narrative identity of White Raven Elegance was developed with the same rigour as a professionally commissioned brand — because it was built to compete with established labels, not to look like a side project.</p>
+
+  <div class="identity-grid">
+    <div class="identity-cell">
+      <p class="identity-label">Brand Name</p>
+      <p class="identity-value">White Raven Elegance</p>
+      <p class="identity-sub">The white raven — nature's rarest anomaly. A symbol of purity, beauty, and the extraordinary.</p>
+    </div>
+    <div class="identity-cell">
+      <p class="identity-label">Slogan</p>
+      <p class="identity-value">"Elegance in every thread."</p>
+      <p class="identity-sub">Speaks to craftsmanship, texture, and the philosophy that clothing is a form of self-expression.</p>
+    </div>
+    <div class="identity-cell">
+      <p class="identity-label">Core Positioning</p>
+      <p class="identity-value">Premium yet accessible Indian fashion</p>
+      <p class="identity-sub">D2C model targeting aspirational buyers who want luxury aesthetics without luxury pricing.</p>
+    </div>
+    <div class="identity-cell">
+      <p class="identity-label">Brand Philosophy</p>
+      <p class="identity-value">Enclothed Cognition</p>
+      <p class="identity-sub">The psychological principle that what we wear influences how we think, feel, and present ourselves. The hidden pillar of the brand's emotional messaging.</p>
+    </div>
+    <div class="identity-cell">
+      <p class="identity-label">Colour Palette</p>
+      <div class="color-swatch">
+        <div class="swatch" style="background:#0D1B2A;" title="Deep Navy"></div>
+        <div class="swatch" style="background:#B8912A;" title="Gold"></div>
+        <div class="swatch" style="background:#FFFFFF; border-color:rgba(255,255,255,0.4);" title="White"></div>
+        <div class="swatch" style="background:#1E3A5F;" title="Navy Mid"></div>
+      </div>
+      <p class="identity-sub" style="margin-top:0.6rem;">Deep navy authority, gold craftsmanship, white rarity.</p>
+    </div>
+    <div class="identity-cell">
+      <p class="identity-label">Instagram</p>
+      <p class="identity-value">@whiteravenelegance</p>
+      <p class="identity-sub">Brand storytelling through poetry-inspired captions, product showcases, and visual content strategy.</p>
+    </div>
+  </div>
+
+  <!-- Logo gallery -->
+  <p class="gallery-label">Logo exploration — 30+ concepts across 5 visual directions</p>
+  <div class="logo-grid">
+    <div class="logo-cell dark">
+      <img src="0b74f1a3-a326-4cfa-a360-cb9adbfd06ea.jpg" alt="WRE Navy Bird Logo">
+      <span class="logo-tag">Final direction</span>
+    </div>
+    <div class="logo-cell">
+      <img src="a-flat-vector-illustrative-style-lettermark-logo-d-y2OuW9DESSCEYiyw0kru1A-4G4EcJkcRBO7IQ9p07VVQQ.jpeg" alt="WR Monogram Wings">
+      <span class="logo-tag">WR monogram</span>
+    </div>
+    <div class="logo-cell">
+      <img src="a-flat-vector-illustration-of-a-circular-emblem-lo-dxmqxKrvTruY5DseuzFc6g-sHiOmdMXTXqUI97j0EOAng.jpeg" alt="Circular Emblem">
+      <span class="logo-tag">Emblem series</span>
+    </div>
+    <div class="logo-cell">
+      <img src="a-flat-vector-illustrative-style-abstract-logo-des-Eo0_kPqUTgmVLBW9Z8LKUQ-AnYySZKQRLSIOQqIH27s1g-cover.jpeg" alt="W Raven Mark">
+      <span class="logo-tag">Letterform W</span>
+    </div>
+    <div class="logo-cell">
+      <img src="a-flat-vector-illustrative-style-wordmark-logo-des---iILt14TZqbwwBel-x9XA-I1IeU-_ASMG6oxcY8icn7g-cover.jpeg" alt="Wordmark teal">
+      <span class="logo-tag">Wordmark — teal</span>
+    </div>
+    <div class="logo-cell">
+      <img src="a-flat-vector-illustrative-wordmark-logo-design-fo-2tSo3IbPQwGwyQrBN4y-hw-6oFMfkOfTb-VRTj6mLE9DA-cover.jpeg" alt="Wordmark navy">
+      <span class="logo-tag">Wordmark — navy</span>
+    </div>
+  </div>
+</section>
+
+<!-- LESSONS LEARNED -->
+<section>
+  <p class="section-eyebrow">What This Built</p>
+  <h2 class="section-title">Skills earned, not <em>studied.</em></h2>
+  <p>Every skill listed below was learned by solving a real problem on a live platform, not by completing a tutorial.</p>
+
+  <ul class="lessons-list">
+    <li><strong>Shopify theme development</strong> — Built a complete storefront from a base theme using CSS and Liquid. Learned how Shopify's template hierarchy works, how sections and blocks are structured, and how to override default styles systematically.</li>
+    <li><strong>E-commerce catalogue management at scale</strong> — Manually managing 400+ SKUs teaches product taxonomy, variant logic, inventory structure, and the operational discipline that most developers never touch.</li>
+    <li><strong>Payment gateway integration</strong> — Integrated Razorpay in a live production environment. Understood webhook flows, order state management, and what "a transaction failed" actually means from both sides of the checkout.</li>
+    <li><strong>Brand identity design process</strong> — Explored 30+ logo concepts across 5 visual directions. Learned colour psychology, typographic hierarchy, and how visual identity decisions affect customer trust and perception.</li>
+    <li><strong>Zero-to-one product thinking</strong> — Built something from nothing with no team, no budget, and no roadmap. That requires a different kind of problem-solving than following a spec.</li>
+    <li><strong>Honest relationship with failure</strong> — The store closed due to funding constraints, not product failure. The 10 orders proved the concept worked. The closure was a business decision, not a technical one — and knowing the difference is itself a skill.</li>
+  </ul>
+</section>
+
+<!-- BRAND STORY -->
+<section>
+  <p class="section-eyebrow">The Brand Story</p>
+  <h2 class="section-title">Not a clothing store.<br>An <em>identity.</em></h2>
+
+  <div style="border-left: 2px solid var(--gold); padding-left: 2rem; margin: 2rem 0;">
+    <p style="font-family:'Cormorant Garamond',serif; font-size:1.15rem; font-weight:300; font-style:italic; color:rgba(255,255,255,0.88); line-height:2; max-width:620px;">
+      Every flock follows a pattern.<br>
+      Every sky has familiar wings.<br><br>
+      But once in a while, nature creates something rare.<br><br>
+      <strong style="font-style:normal; color:var(--gold-light); font-weight:400;">A White Raven.</strong><br><br>
+      Uncommon. Distinct. Impossible to ignore.<br><br>
+      White Raven was born from the belief that true elegance comes from individuality — not from trends, not from noise, not from trying to be someone else.<br><br>
+      We create clothing for those who understand that style is more than appearance. It is identity. It is confidence. It is the silent language through which people introduce themselves before they ever speak.<br><br>
+      Every thread carries a purpose.<br>
+      Every design carries intention.<br><br>
+      Because elegance is not something you wear.<br>
+      It is something you become.
+    </p>
+  </div>
+
+  <p style="font-family:'Cormorant Garamond',serif; font-size:1.1rem; font-style:italic; color:var(--gold-pale); margin-top:1rem;">— White Raven. Elegance in every thread.</p>
+</section>
+
+<!-- MANIFESTO -->
+<section>
+  <p class="section-eyebrow">Brand Manifesto</p>
+  <h2 class="section-title">A philosophy before<br>a <em>product.</em></h2>
+  <p>Most clothing startups begin with: <em style="color:var(--muted)">"Let's sell clothes."</em> White Raven began with: <em style="color:var(--gold-light)">"Let's build an identity."</em> That distinction shaped every decision — from the colour palette to the product copy to the brand soundtrack.</p>
+
+  <div class="callout" style="margin-top:2rem;">
+    <p style="font-family:'Cormorant Garamond',serif; font-size:1.05rem; font-style:italic; line-height:2; color:rgba(255,255,255,0.82);">
+      "In a world that rewards imitation, we celebrate individuality.<br><br>
+      We believe elegance is not a trend.<br>
+      It is a way of thinking.<br>
+      A way of carrying yourself.<br>
+      A way of showing the world who you are without saying a word.<br><br>
+      White Raven exists for those who understand that true style is never loud.<br><br>
+      It is remembered.<br><br>
+      <strong style="font-style:normal; color:var(--gold-light);">Elegance in every thread.</strong>"
+    </p>
+  </div>
+
+  <div class="identity-grid" style="margin-top:2.5rem;">
+    <div class="identity-cell">
+      <p class="identity-label">Brand Archetype</p>
+      <p class="identity-value">The Ruler × The Creator × The Sage</p>
+      <p class="identity-sub">Class and authority. Originality and vision. Wisdom and thoughtfulness. White Raven sat at the intersection of all three.</p>
+    </div>
+    <div class="identity-cell">
+      <p class="identity-label">Brand Personality</p>
+      <p class="identity-value">Quiet confidence</p>
+      <p class="identity-sub">Not loud luxury. Not flashy fashion. Elegant, intelligent, calm, sophisticated — modern without being trend-dependent.</p>
+    </div>
+    <div class="identity-cell">
+      <p class="identity-label">Core Emotional Promise</p>
+      <p class="identity-value">The customer isn't buying fabric.</p>
+      <p class="identity-sub">They're buying confidence. Presence. Identity. Self-respect. The clothing is the medium, not the message.</p>
+    </div>
+    <div class="identity-cell">
+      <p class="identity-label">The White Raven Symbol</p>
+      <p class="identity-value">Rarity. Intelligence. Fearlessness.</p>
+      <p class="identity-sub">A black raven is common. A white raven is extraordinary. You don't need to become someone else to stand out — your uniqueness already makes you rare.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CLOSING -->
+<div class="closing">
+  <p class="closing-quote">"White Raven wasn't just a clothing store.<br>It was proof that with enough obsession,<br>one person can build a world."</p>
+  <p class="closing-attr">— Ajay Singh Ahlawat, Founder &nbsp;·&nbsp; Built 2024 &nbsp;·&nbsp; Will rise again.</p>
+</div>
+
+<footer>
+  <p>Built by <span>Ajay Singh Ahlawat</span> &nbsp;·&nbsp; aj2592@gmail.com &nbsp;·&nbsp; 089494 68763 &nbsp;·&nbsp; Gurgaon, India</p>
+</footer>
+
+</body>
+</html>
